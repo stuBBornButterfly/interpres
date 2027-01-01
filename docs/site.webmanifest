@@ -2,7 +2,7 @@
   "name": "Interpres",
   "short_name": "Interpres",
   "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
-  "theme_color": "#0b5fc4",
+  "theme_color": "#0e5b5e",
   "background_color": "#ffffff",
   "display": "browser"
 }

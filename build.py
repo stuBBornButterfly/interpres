@@ -57,9 +57,7 @@ def social_html(config, t):
         icon = f'<i class="{ICONS[name]}" aria-hidden="true"></i>'
         if url:
             items.append(f'<li><a href="{html.escape(url)}" aria-label="{config["ORG"]} on {name}">{icon}</a></li>')
-        else:
-            items.append(f'<li><span role="img" aria-label="{name}: {t["SOON"]}" title="{name}: {t["SOON"]}">{icon}</span></li>')
-    return '<ul class="social">' + "".join(items) + "</ul>"
+    return '<ul class="social">' + "".join(items) + "</ul>" if items else ""
 
 
 def credits_html(root):
@@ -80,7 +78,7 @@ def main():
     layout = (SRC / "layout.html").read_text(encoding="utf-8")
     jsonld = (SRC / "jsonld.html").read_text(encoding="utf-8")
     base = {k: v for k, v in config.items() if isinstance(v, str)}
-    flags = {"EMAIL": bool(config["EMAIL"]), "NEWSLETTER": bool(config["EMAIL"] or config["NEWSLETTER_ACTION"])}
+    flags = {"SOCIAL": any(config["SOCIAL"].values()), "EMAIL": bool(config["EMAIL"]), "NEWSLETTER": bool(config["EMAIL"] or config["NEWSLETTER_ACTION"])}
     layout, jsonld = cond(layout, flags), cond(jsonld, flags)
     site_root = urlparse(config["DOMAIN"]).path.rstrip("/") + "/"
 
