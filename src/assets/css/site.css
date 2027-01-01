@@ -191,7 +191,7 @@ a:hover { text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 640px) { .g-row { grid-template-columns: minmax(0, 1fr); } .g-head > span { display: none; } }
 
 /* people */
-.person { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px 24px; align-items: start; }
+.person { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px 24px; align-items: start; align-content: start; }
 .avatar { width: 96px; height: 96px; border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #fff; font-weight: 700; font-size: 32px; }
 .person h3 { font-size: 23px; margin: 6px 0 2px; }
 .person .role { color: var(--blue); font-weight: 600; font-size: 15px; margin-bottom: 12px; }
