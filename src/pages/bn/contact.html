@@ -1,0 +1,45 @@
+<!--
+title: যোগাযোগ · {{ORG}}
+description: গবেষণা, স্বেচ্ছাসেবা, গণমাধ্যম, অনুষ্ঠান বা অর্থায়ন নিয়ে {{ORG}}-এর সঙ্গে যোগাযোগ করুন। বাংলা বা ইংরেজিতে লিখুন।
+nav: contact
+h1: যোগাযোগ
+lede: প্রশ্ন, ভাবনা বা সহযোগিতা: আপনার কথা শুনতে চাই।
+-->
+    <section class="sec">
+      <div class="wrap two-col">
+        <!--IF EMAIL-->
+        <form class="form" id="contact-form" data-to="{{EMAIL}}" novalidate>
+          <div><label for="c-name">আপনার নাম</label><input id="c-name" name="name" autocomplete="name" required></div>
+          <div><label for="c-email">আপনার ইমেইল</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="c-org">প্রতিষ্ঠান (ঐচ্ছিক)</label><input id="c-org" name="org" autocomplete="organization"></div>
+          <div>
+            <label for="c-topic">বিষয়</label>
+            <select id="c-topic" name="topic">
+              <option>গবেষণা সহযোগিতা</option>
+              <option>স্বেচ্ছাসেবা</option>
+              <option>অনুষ্ঠান ও আলোচনা</option>
+              <option>গণমাধ্যম</option>
+              <option>অর্থায়ন</option>
+              <option>অন্যান্য</option>
+            </select>
+          </div>
+          <div><label for="c-msg">বার্তা</label><textarea id="c-msg" name="message" required></textarea></div>
+          <div><button class="btn" type="submit"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i>বার্তা পাঠান</button></div>
+          <p class="form-msg" id="form-msg" role="status" hidden></p>
+          <p class="small">এতে আপনার ইমেইল অ্যাপে বার্তাটি তৈরি হয়ে খুলবে। এই ওয়েবসাইটে কিছুই সংরক্ষিত হয় না।</p>
+        </form>
+        <!--ELSE-->
+        <div class="box"><h3>আমাদের ইমেইল ঠিকানা শিগগিরই আসছে</h3><p>প্রতিষ্ঠানের ইমেইল তৈরির কাজ চলছে। ততদিন হালনাগাদ খবরের জন্য আমাদের সংবাদ পাতা দেখুন।</p><a class="btn" href="{{L}}news.html">সংবাদ পড়ুন</a></div>
+        <!--END-->
+        <div class="box">
+          <!--IF EMAIL-->
+          <h3><i class="fa-regular fa-envelope" aria-hidden="true"></i> ইমেইল</h3>
+          <p class="addr"><a href="mailto:{{EMAIL}}" lang="en">{{EMAIL}}</a></p>
+          <!--END-->
+          <h3><i class="fa-solid fa-newspaper" aria-hidden="true"></i> গণমাধ্যম</h3>
+          <p>বিষয়ের ঘরে “Media” লিখুন এবং আপনার সময়সীমা জানান।</p>
+          <h3><i class="fa-solid fa-handshake" aria-hidden="true"></i> সহযোগিতা</h3>
+          <p>আপনি কোন ভাষা বা আইনের কোন ক্ষেত্রে কাজ করেন, জানান।</p>
+        </div>
+      </div>
+    </section>

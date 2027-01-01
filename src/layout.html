@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  {{SEARCH_META}}
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="{{DOMAIN}}/{{PATH}}">
+  <link rel="alternate" hreflang="en" href="{{DOMAIN}}/{{EN_PATH}}">
+  <link rel="alternate" hreflang="bn" href="{{DOMAIN}}/{{BN_PATH}}">
+  <meta name="theme-color" content="#0b5fc4">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ORG}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{DOMAIN}}/{{PATH}}">
+  <meta property="og:image" content="{{DOMAIN}}/{{OG_IMAGE}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{ROOT}}favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="{{ROOT}}site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="{{ROOT}}assets/css/site.css">
+  {{JSONLD}}
+</head>
+<body>
+  <a class="skip" href="#main">{{T_SKIP}}</a>
+
+  <div class="util">
+    <div class="wrap">
+      <span class="util-tag">{{T_UTIL}}</span>
+      <div class="util-right">
+        {{SOCIAL}}
+        <nav class="langs" aria-label="Language">{{LANGS}}</nav>
+      </div>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{{L}}index.html">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0b5fc4"/><g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10 7 20l8 10" stroke="#fff"/><path d="M25 10l8 10-8 10" stroke="#fff"/><path d="M20 8v24" stroke="#9cc4f5"/></g></svg>
+        <span><span class="brand-name">{{ORG}}</span><span class="brand-long">{{T_ORG_LONG}}</span></span>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="site-nav"><i class="fa-solid fa-bars" aria-hidden="true"></i><span>{{T_MENU}}</span></button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul>
+          {{NAV}}
+        </ul>
+        <a class="btn" href="{{L}}get-involved.html">{{T_NAV_INVOLVED}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{PHEAD}}
+{{BODY}}
+  </main>
+
+  <section class="news-band" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div>
+        <h2 id="sub-title">{{T_SUB_TITLE}}</h2>
+        <p>{{T_SUB_TEXT}}</p>
+      </div>
+      <!--IF NEWSLETTER-->
+      <form class="sub-form" data-action="{{NEWSLETTER_ACTION}}" data-to="{{EMAIL}}" novalidate>
+        <label class="sr-only" for="sub-email">{{T_SUB_LABEL}}</label>
+        <input id="sub-email" name="email" type="email" autocomplete="email" placeholder="{{T_SUB_PLACEHOLDER}}" required>
+        <button class="btn white" type="submit">{{T_SUB_BUTTON}}</button>
+        <p class="sub-msg" role="status" hidden></p>
+      </form>
+      <!--ELSE-->
+      <p class="soon"><i class="fa-regular fa-clock" aria-hidden="true"></i> {{T_SUB_SOON}}</p>
+      <!--END-->
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="{{L}}index.html">
+          <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0b5fc4"/><g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10 7 20l8 10" stroke="#fff"/><path d="M25 10l8 10-8 10" stroke="#fff"/><path d="M20 8v24" stroke="#9cc4f5"/></g></svg>
+          <span><span class="brand-name">{{ORG}}</span><span class="brand-long">{{T_ORG_LONG}}</span></span>
+        </a>
+        <p>{{T_FOOT_ABOUT}}</p>
+        <h2>{{T_FOOT_FOLLOW}}</h2>
+        {{SOCIAL}}
+      </div>
+      <div>
+        <h2>{{T_FOOT_INSTITUTE}}</h2>
+        <ul class="links">
+          <li><a href="{{L}}about.html">{{T_NAV_ABOUT}}</a></li>
+          <li><a href="{{L}}people.html">{{T_NAV_PEOPLE}}</a></li>
+          <li><a href="{{L}}get-involved.html">{{T_NAV_INVOLVED}}</a></li>
+          <li><a href="{{L}}contact.html">{{T_NAV_CONTACT}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{T_FOOT_WORK}}</h2>
+        <ul class="links">
+          <li><a href="{{L}}research.html">{{T_NAV_RESEARCH}}</a></li>
+          <li><a href="{{L}}projects.html">{{T_NAV_PROJECTS}}</a></li>
+          <li><a href="{{L}}news.html">{{T_NAV_NEWS}}</a></li>
+          <li><a href="{{L}}events.html">{{T_NAV_EVENTS}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{T_FOOT_CONTACT}}</h2>
+        <ul class="links">
+          <!--IF EMAIL--><li><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li><!--ELSE--><li>{{T_EMAIL_SOON}}</li><!--END-->
+          <li>{{OTHER_LANG_LINK}}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap foot-base">
+      <p>{{T_COPYRIGHT}}</p>
+      <p><a href="{{L}}privacy.html">{{T_PRIVACY}}</a><a href="{{L}}credits.html">{{T_CREDITS}}</a></p>
+    </div>
+  </footer>
+  <script src="{{ROOT}}assets/js/site.js"></script>
+</body>
+</html>

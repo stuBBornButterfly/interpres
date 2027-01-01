@@ -1,0 +1,45 @@
+<!--
+title: Contact us · {{ORG}}
+description: Contact {{ORG}} about research, volunteering, media, events or funding. Write in English or Bangla.
+nav: contact
+h1: Contact us
+lede: Questions, ideas or partnerships: we would like to hear from you.
+-->
+    <section class="sec">
+      <div class="wrap two-col">
+        <!--IF EMAIL-->
+        <form class="form" id="contact-form" data-to="{{EMAIL}}" novalidate>
+          <div><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
+          <div><label for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="c-org">Organisation (optional)</label><input id="c-org" name="org" autocomplete="organization"></div>
+          <div>
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>Research collaboration</option>
+              <option>Volunteering</option>
+              <option>Events and talks</option>
+              <option>Media</option>
+              <option>Funding</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
+          <div><button class="btn" type="submit"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i>Send message</button></div>
+          <p class="form-msg" id="form-msg" role="status" hidden></p>
+          <p class="small">This opens your email app with your message ready to send. Nothing is stored on this website.</p>
+        </form>
+        <!--ELSE-->
+        <div class="box"><h3>Our email address is coming soon</h3><p>We are setting up the institute's email. Until then, follow our news for updates.</p><a class="btn" href="{{L}}news.html">Read our news</a></div>
+        <!--END-->
+        <div class="box">
+          <!--IF EMAIL-->
+          <h3><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email</h3>
+          <p class="addr"><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+          <!--END-->
+          <h3><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Media</h3>
+          <p>Put “Media” in the subject line and tell us your deadline.</p>
+          <h3><i class="fa-solid fa-handshake" aria-hidden="true"></i> Partnerships</h3>
+          <p>Tell us which language or area of law you work on.</p>
+        </div>
+      </div>
+    </section>
