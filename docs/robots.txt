@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stubbornbutterfly.github.io/interpres/sitemap.xml
+Sitemap: https://interpres-institute.vercel.app/sitemap.xml

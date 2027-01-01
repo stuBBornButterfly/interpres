@@ -4,7 +4,7 @@ The bilingual (English and Bangla) website for **Interpres: Institute for AI, La
 
 It's a static site made of plain HTML, CSS and a little JavaScript, with no framework and no server.
 
-**Live site:** https://stubbornbutterfly.github.io/interpres/ (hosted free on GitHub Pages from the `docs/` folder)
+**Live site:** https://interpres-institute.vercel.app (hosted free on Vercel, which serves the `docs/` folder; settings in `vercel.json`)
 
 ## Folders
 
@@ -18,7 +18,7 @@ It's a static site made of plain HTML, CSS and a little JavaScript, with no fram
 | `src/assets/` | Stylesheet, script, logo and photos. |
 | `photo-credits.json` | Photographer and licence for each photo. The Photo credits page is built from it. |
 | `build.py` | Puts everything together. |
-| `docs/` | **The finished website**, which GitHub Pages serves. Don't edit it by hand: it is rebuilt each time. |
+| `docs/` | **The finished website**, which Vercel serves. Don't edit it by hand: it is rebuilt each time. |
 
 ## Build and preview
 
@@ -75,8 +75,8 @@ git commit -m "Describe your change"
 git push
 ```
 
-GitHub Pages updates the live site about a minute after the push.
+Vercel updates the live site about a minute after the push.
 
 ## Your own domain (later)
 
-If you buy a domain, set `DOMAIN` in `config.json` to it. Then add the domain under the repository's Settings → Pages → Custom domain, and follow GitHub's instructions for the DNS records.
+If you buy a domain, set `DOMAIN` in `config.json` to it and rebuild. Then add the domain in Vercel under the project's Settings → Domains, and follow Vercel's instructions for the DNS records.
