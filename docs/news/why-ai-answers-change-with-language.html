@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Why AI answers change with the language · Interpres</title>
   
-  <meta name="description" content="What research tells us about why AI models can answer differently, and less safely, in Bangla and other lower-resource languages.">
+  <meta name="description" content="Why AI models can answer differently, and less safely, in Bangla than in English: training data, safety training, what happens inside the model, and how people really type.">
   <link rel="canonical" href="https://interpres-institute.vercel.app/news/why-ai-answers-change-with-language.html">
   <link rel="alternate" hreflang="en" href="https://interpres-institute.vercel.app/news/why-ai-answers-change-with-language.html">
   <link rel="alternate" hreflang="bn" href="https://interpres-institute.vercel.app/bn/news/why-ai-answers-change-with-language.html">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Interpres">
   <meta property="og:title" content="Why AI answers change with the language · Interpres">
-  <meta property="og:description" content="What research tells us about why AI models can answer differently, and less safely, in Bangla and other lower-resource languages.">
+  <meta property="og:description" content="Why AI models can answer differently, and less safely, in Bangla than in English: training data, safety training, what happens inside the model, and how people really type.">
   <meta property="og:url" content="https://interpres-institute.vercel.app/news/why-ai-answers-change-with-language.html">
   <meta property="og:image" content="https://interpres-institute.vercel.app/assets/img/photos/servers.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -60,21 +60,35 @@
   </header>
 
   <main id="main">
-    <section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../news.html">News</a><span aria-hidden="true">/</span><span aria-current="page">Why AI answers change</span></nav><h1>Why AI answers change with the language</h1><p class="lede">1 January 2027 · Explainer</p><figure class="phead-photo"><img src="../assets/img/photos/servers.jpg" alt="A technician working with a laptop at a server rack"></figure></div></section>
+    <section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../news.html">News</a><span aria-hidden="true">/</span><span aria-current="page">Why AI answers change</span></nav><p class="label">Explainer</p><h1>Why AI answers change with the language</h1><p class="lede">1 January 2027 · Ask an AI chatbot a question in English, then ask the same question in Bangla. The answers may not match. Here is what research tells us about why.</p><figure class="phead-photo"><img src="../assets/img/photos/servers.jpg" alt="A technician working with a laptop at a server rack"></figure></div></section>
 <section class="sec">
       <div class="wrap article">
         <div class="prose">
-          <p>Ask an AI chatbot a question in English, then ask the same question in Bangla. The answers may not match. Here is what research tells us about why.</p>
-          <h2>1. Most AI learns mostly from English</h2>
-          <p>Language technology is spread very unevenly across the world's 7,000-plus languages. A few languages have huge amounts of data and tools; most have very little (<a href="https://aclanthology.org/2020.acl-main.560/">Joshi et al., 2020</a>).</p>
-          <h2>2. Safety checks are weaker in some languages</h2>
-          <p>Researchers found that large language models give less safe answers in lower-resource languages, Bengali among them (<a href="https://arxiv.org/abs/2310.00905">Wang et al., 2023</a>).</p>
+          <p>Try it yourself. Ask a chatbot “What rights does a child have to education?” in English, then ask the same thing in Bangla. You may get a shorter answer, a vaguer one, or simply a different one. This is not bad luck. Researchers have found at least four reasons it happens.</p>
+
+          <h2>1. AI learns mostly from English</h2>
+          <p>AI language models learn from huge amounts of text, much of it collected from the web. The web is not balanced. In the largest open web archive, 44% of pages are in English and about 0.12% are in Bangla, even though Bangla is one of the ten most spoken languages in the world.</p>
+          <p>This imbalance runs across the world's more than 7,000 languages. A well-known 2020 study found that a handful of languages have huge amounts of data and tools, while most have very little and risk being left behind by language technology.</p>
+
+          <h2>2. Safety training is mostly done in English</h2>
+          <p>Before release, AI models are trained to refuse harmful requests and avoid dangerous answers. Most of that training and testing happens in English. A 2024 study tested AI models in ten languages and found that every one was clearly less safe outside English. Bengali, Hindi and Japanese were the three least safe languages tested.</p>
+
           <h2>3. Inside the model, English often leads</h2>
-          <p>Studies that look inside multilingual models suggest they work through something close to English in their middle layers (<a href="https://aclanthology.org/2024.acl-long.820/">Wendler et al., 2024</a>), and that small groups of “language neurons” control how well a model handles each language (<a href="https://aclanthology.org/2024.acl-long.309/">Tang et al., 2024</a>).</p>
+          <p>Researchers can look inside open AI models to see how they process a question. One study found that Llama models, even when working in other languages, pass through something close to English in their middle layers. Another found small groups of “language-specific neurons” that strongly affect how well a model handles each language.</p>
+          <p>If a model's knowledge is stored closer to English, some of it may be lost on the way to an answer in Bangla. Finding out exactly where is one of the things we study.</p>
+
           <h2>4. People don't type like textbooks</h2>
-          <p>Many Bangla speakers write in everyday language, or in Latin letters (“Banglish”). AI is rarely tested on this, so its answers can get worse.</p>
+          <p>Many Bangla speakers write in everyday language, mix in English words, or type Bangla in Latin letters (“Banglish”). AI is mostly tested on formal, carefully written text, so it is rarely checked on the way people actually ask for help.</p>
+
+          <blockquote>For most questions, a weaker answer is an inconvenience. For a question about your rights, it can decide whether you know you can seek justice.</blockquote>
+
+          <h2>Why this matters for the law</h2>
+          <p>Legal language is precise. A single word, such as “may” instead of “must”, can change what a right means. International law takes this seriously: when a treaty exists in several languages, its terms are presumed to mean the same in each. We think AI should be held to the same standard.</p>
+
           <h2>What we are doing</h2>
-          <p>Nobody yet tests how well AI explains international law and human rights across languages. That is our work. <a href="../research.html">See how we do it</a>.</p>
+          <p>Studies so far have tested general knowledge and safety. Nobody has yet measured how well AI explains international law and human rights across languages, or looked inside the models to find out why it fails. That is our work. <a href="../research.html">See how we do it</a>.</p>
+
+          <p class="refs">Sources: <a href="https://commoncrawl.github.io/cc-crawl-statistics/plots/languages">Common Crawl statistics</a>, crawl of December 2026 · Joshi et al., <a href="https://aclanthology.org/2020.acl-main.560/">The State and Fate of Linguistic Diversity and Inclusion in the NLP World</a>, ACL 2020 · Wang et al., <a href="https://aclanthology.org/2024.findings-acl.349">All Languages Matter</a>, ACL Findings 2024 · Wendler et al., <a href="https://aclanthology.org/2024.acl-long.820">Do Llamas Work in English?</a>, ACL 2024 · Tang et al., <a href="https://aclanthology.org/2024.acl-long.309/">Language-Specific Neurons</a>, ACL 2024 · Vienna Convention on the Law of Treaties, art. 33</p>
         </div>
         <aside class="aside">
           <h3>Get involved</h3>
