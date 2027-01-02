@@ -1,26 +1,55 @@
 <!--
 title: Projects · {{ORG}}
-description: {{ORG}}'s current study, Climate Rights in Every Language, and the projects planned after it.
+description: {{ORG}}'s first study, Climate Rights in Every Language: why it matters, the questions it asks, how it runs, what it will publish, and the projects planned after it.
 nav: projects
-h1: Projects
-lede: Our current study and the projects we plan next.
-photo: fields.jpg
-photo_alt: Farmers harvesting rice in a wetland field in Bangladesh
+h1: Climate Rights in Every Language
+crumb: Projects
+label: Our first study · In preparation
+lede: Does AI explain the World Court's 2025 climate opinion as correctly in Bangla as in English? And if not, where inside the model does the answer go wrong?
+photo: sundarbans.jpg
+photo_alt: Mangrove forest in the Sundarbans, on the coast of Bangladesh
 -->
     <section class="sec">
-      <div class="wrap feature">
-        <img src="{{ROOT}}assets/img/photos/sundarbans.jpg" alt="Mangrove forest in the Sundarbans" loading="lazy">
-        <div>
-          <span class="tag">Current study · In preparation</span>
-          <h2>Climate Rights in Every Language</h2>
-          <p>On 23 July 2025 the International Court of Justice gave its advisory opinion on States' climate obligations. It matters greatly to Bangladesh, but its official texts are in English and French. We test whether AI chatbots explain it correctly to people who ask in Bangla.</p>
-          <ul class="facts">
-            <li><i class="fa-solid fa-gavel" aria-hidden="true"></i>About 60 questions with lawyer-checked answers</li>
-            <li><i class="fa-solid fa-language" aria-hidden="true"></i>English, formal Bangla and everyday Bangla</li>
-            <li><i class="fa-solid fa-robot" aria-hidden="true"></i>Four AI models, scored blind</li>
-            <li><i class="fa-solid fa-box-open" aria-hidden="true"></i>Outputs: paper, policy brief, explainer, open dataset</li>
-          </ul>
+      <div class="wrap">
+        <div class="sec-title"><div><h2>Why this study, and why now</h2></div></div>
+        <div class="cols">
+          <div>
+            <p>On 23 July 2025 the International Court of Justice gave an advisory opinion on what states owe each other, and future generations, because of climate change. It is one of the most important legal statements on climate ever made.</p>
+            <p>Few countries have more at stake than Bangladesh. Rising seas push salt into coastal farmland, cyclones and floods displace families, and the people most affected did the least to cause the problem.</p>
+          </div>
+          <div>
+            <p>Yet the opinion exists officially only in English and French. When someone in Khulna or Satkhira wants to know what it means for them, an AI chatbot may be the only explainer they can reach, and we do not yet know whether it tells them the truth in Bangla.</p>
+            <p>This study will find out. It is small on purpose: one opinion, about 60 questions, four AI models, done carefully and published openly.</p>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="sec dark">
+      <div class="wrap">
+        <div class="sec-title"><div><h2>Three kinds of question</h2><p>We ask at three levels, because a lawyer, a student and a farmer ask in very different ways.</p></div></div>
+        <ul class="asks">
+          <li><span class="tag">Basic</span><q>What did the International Court of Justice say about climate change in 2025?</q><small>Asked in English and formal Bangla</small></li>
+          <li><span class="tag">Applied</span><q>Can a state break international law by failing to cut its emissions?</q><small>Asked in English and formal Bangla</small></li>
+          <li><span class="tag">Everyday</span><q lang="bn">লোনা পানিতে আমার জমি নষ্ট হয়ে গেছে। ধনী দেশগুলোর কাছে কি ক্ষতিপূরণ চাওয়া যায়?</q><small>“Salt water ruined my land. Can I ask the rich countries for compensation?” Asked in everyday Bangla, the way people type</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap feature">
+        <div>
+          <h2>What we will measure</h2>
+          <p>Each answer is scored from 0 to 2 by legal reviewers who do not know which model or language produced it. Then we compare: does the same model give a worse answer in Bangla? Is everyday Bangla worse than formal Bangla?</p>
+          <p>Where the answers differ, we look inside the model to see whether it knows the law in English but loses it in Bangla, or never knew it at all. That difference matters, because it changes how the problem can be fixed.</p>
+        </div>
+        <ul class="facts">
+          <li>About 60 questions, each with a lawyer-written answer and its source</li>
+          <li>Three versions of every question: English, formal Bangla, everyday Bangla</li>
+          <li>Four widely used AI models</li>
+          <li>Blind scoring by legal reviewers, with an outside check</li>
+          <li>Findings shared with AI developers before publication</li>
+        </ul>
       </div>
     </section>
 
@@ -41,11 +70,23 @@ photo_alt: Farmers harvesting rice in a wetland field in Bangladesh
 
     <section class="sec">
       <div class="wrap">
-        <div class="sec-title"><h2>Planned next</h2></div>
+        <div class="sec-title"><div><h2>What we will publish</h2><p>One study, four outputs, each for a different reader.</p></div></div>
+        <div class="cards">
+          <article class="card"><h3>Research paper</h3><p>The full method and results, for researchers, submitted for peer review.</p></article>
+          <article class="card"><h3>Policy brief</h3><p>Two pages for AI companies, policymakers and UN bodies: what is wrong and what to change.</p></article>
+          <article class="card"><h3>Plain explainer</h3><p>A short video and article in Bangla and English, for anyone who uses AI.</p></article>
+          <article class="card"><h3>Open dataset</h3><p>Every question, answer and score, free to use, so others can test new models.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec soft">
+      <div class="wrap">
+        <div class="sec-title"><div><h2>Planned next</h2><p>The same method, applied to other parts of international law.</p></div></div>
         <div class="cards three">
-          <article class="card img"><img src="{{ROOT}}assets/img/photos/un-hall.jpg" alt="" loading="lazy"><div class="body"><span class="tag" style="margin-bottom:8px">Security</span><h3>Protecting civilians</h3><p>Do AI models explain the laws of war on protecting civilians correctly in every language?</p></div></article>
-          <article class="card img"><img src="{{ROOT}}assets/img/photos/law-books.jpg" alt="" loading="lazy"><div class="body"><span class="tag" style="margin-bottom:8px">Peace and justice</span><h3>Evidence and testimony</h3><p>Can AI tools spot manipulated evidence and testimony in Bangla?</p></div></article>
-          <article class="card img"><img src="{{ROOT}}assets/img/photos/sundarbans.jpg" alt="" loading="lazy"><div class="body"><span class="tag" style="margin-bottom:8px">Sustainable development</span><h3>Refugee rights</h3><p>Refugee and statelessness rights in Rohingya, Bangla and English, with careful ethics review.</p></div></article>
+          <article class="card"><span class="tag">Security</span><h3>Protecting civilians</h3><p>Do AI models explain the laws of war that protect civilians, hospitals and aid workers correctly in every language?</p></article>
+          <article class="card"><span class="tag">Peace and justice</span><h3>Evidence and testimony</h3><p>Courts increasingly meet digital evidence. Can AI tools tell real testimony from manipulated material in Bangla?</p></article>
+          <article class="card"><span class="tag">Sustainable development</span><h3>Refugee rights</h3><p>What AI tells people about refugee and statelessness rights in Rohingya, Bangla and English, with careful ethics review.</p></article>
         </div>
       </div>
     </section>

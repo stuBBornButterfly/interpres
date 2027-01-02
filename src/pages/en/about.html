@@ -1,63 +1,80 @@
 <!--
 title: About us · {{ORG}}
-description: The mission, values, governance and plans of {{ORG}}, an independent institute for AI, language and international law.
+description: Why {{ORG}} exists, the story behind it, what its name means, the principles it works by, and how it is run.
 nav: about
-h1: About us
-lede: {{ORG}} is an independent research and public-interest institute on AI, language and international law, founded in {{FOUNDED}}.
+h1: We hold AI to the same standard in every language.
+crumb: About us
+lede: {{ORG}} is an independent research and public-interest institute on AI, language and international law, founded in {{FOUNDED}} by a lawyer and an AI researcher.
 photo: hague.jpg
-photo_alt: The Peace Palace in The Hague
+photo_alt: The Peace Palace in The Hague, seat of the International Court of Justice
 -->
     <section class="sec">
-      <div class="wrap cards two">
-        <article class="card"><div class="ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div><h3>Our mission</h3><p>To make AI accountable to people and to international law, in every language, starting with the languages AI leaves behind.</p></article>
-        <article class="card"><div class="ico"><i class="fa-solid fa-earth-asia" aria-hidden="true"></i></div><h3>Our vision</h3><p>A world where anyone can get a correct answer about their rights from AI, in their own language.</p></article>
+      <div class="wrap">
+        <p class="label ink">Our mission</p>
+        <p class="statement">To make AI accountable to people and to international law, in every language, <span class="hl">starting with the languages AI leaves behind.</span></p>
+        <p class="lede">Our vision is simple: anyone, anywhere, should be able to ask AI about their rights in their own language and get an answer that is correct.</p>
       </div>
     </section>
 
     <section class="sec soft">
       <div class="wrap">
-        <div class="sec-title"><h2>Our values</h2></div>
-        <div class="cards three">
-          <article class="card"><div class="ico"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></div><h3>Evidence first</h3><p>Every finding traces to a source, a dataset and a method others can repeat.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-language" aria-hidden="true"></i></div><h3>Every language counts</h3><p>We test the language people really use, formal and everyday.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-lock-open" aria-hidden="true"></i></div><h3>Open by default</h3><p>Our papers, data and code are free for anyone to use.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div><h3>Independent</h3><p>No funder decides our questions or findings. We name every funder.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div><h3>Responsible</h3><p>We tell AI developers what we found before we publish.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i></div><h3>Do no harm</h3><p>Public legal sources only, and no personal data.</p></article>
+        <div class="sec-title"><div><p class="label">Our story</p><h2>Two fields, one gap</h2></div></div>
+        <div class="cols">
+          <div>
+            <p>{{ORG}} began with two people and one problem. Mahia Rahman is a lawyer working in public international law, transitional justice and climate justice. Ayesha Siddika is an AI researcher who builds and tests language technology, with a focus on Bangla.</p>
+            <p>Working separately, we kept running into the same gap. International law is written in a handful of languages: the United Nations works in six, the World Court in two, and Bangla is not among them. AI, meanwhile, answers best in English.</p>
+          </div>
+          <div>
+            <p>For the 284 million people who speak Bangla, that means the two newest ways to learn about your rights, reading the law online and asking an AI chatbot, both work worse in the language you actually speak.</p>
+            <p>We founded {{ORG}} to measure that gap honestly, to explain why it happens, and to push for it to close. Bangla is where we start, because it is our language and our expertise. The mission covers every language that AI leaves behind.</p>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap feature">
-        <img src="{{ROOT}}assets/img/photos/law-books.jpg" alt="Law books on library shelves" loading="lazy">
-        <div>
-          <h2>Our name</h2>
-          <p><i lang="la">Interpres</i> is Latin for “interpreter”: one who explains. It stands for the three kinds of interpretation in our work.</p>
-          <ul class="facts">
-            <li><i class="fa-solid fa-gavel" aria-hidden="true"></i>Interpreting the law</li>
-            <li><i class="fa-solid fa-microchip" aria-hidden="true"></i>Interpreting AI models</li>
-            <li><i class="fa-solid fa-language" aria-hidden="true"></i>Interpreting between languages</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec soft" id="governance">
-      <div class="wrap cards two">
-        <article class="card"><h3>Governance</h3><p>{{ORG}} is led by its two co-founders as co-directors: Ayesha Siddika (AI and Language) and Mahia Rahman (Law and Policy). We are forming an international advisory board.</p></article>
-        <article class="card"><h3>Legal status and funding</h3><p>We currently work as an independent initiative and plan to register as a non-profit foundation in 2027. When we receive funding, we will list every funder here.</p></article>
       </div>
     </section>
 
     <section class="sec">
       <div class="wrap">
-        <div class="sec-title"><h2>Our road ahead</h2></div>
+        <div class="sec-title"><div><h2>Why “{{ORG}}”</h2><p><i lang="la">Interpres</i> is Latin for an interpreter: someone who explains, and who carries meaning from one language to another. Our work needs all three kinds of interpretation.</p></div></div>
+        <ol class="ev">
+          <li><h3>Interpreting the law</h3><p>Many treaties are equally valid in several languages, and lawyers must read them so they mean the same thing in each. The Vienna Convention on the Law of Treaties sets that rule. We ask the same of AI.</p><p class="src">Vienna Convention on the Law of Treaties, art. 33</p></li>
+          <li><h3>Interpreting AI</h3><p>Interpretability research looks inside AI models to explain how they reach an answer. We use it to find the exact point where legal knowledge gets lost between languages.</p></li>
+          <li><h3>Interpreting between languages</h3><p>Every study we run is in more than one language, translated and checked by native speakers, including the everyday Bangla people really use.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec soft">
+      <div class="wrap">
+        <div class="sec-title"><div><h2>What we stand for</h2><p>Six principles guide every study we run.</p></div></div>
+        <div class="cards three">
+          <article class="card"><h3>Evidence first</h3><p>Every finding traces back to a source, a dataset and a method that others can check and repeat. If we can't show it, we don't claim it.</p></article>
+          <article class="card"><h3>Every language counts</h3><p>We test the language people really speak, formal and everyday, because that is how people actually ask for help.</p></article>
+          <article class="card"><h3>Open by default</h3><p>Our papers, datasets and code are free for anyone to use, so other researchers can test our work and build on it.</p></article>
+          <article class="card"><h3>Independent</h3><p>No funder decides our questions or our findings. When we receive funding, we will name every funder on this page.</p></article>
+          <article class="card"><h3>Responsible</h3><p>We tell AI developers what we found before we publish, so they have a chance to fix it.</p></article>
+          <article class="card"><h3>Do no harm</h3><p>We use public legal sources only and collect no personal data. Sensitive topics get an extra ethics review.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="governance">
+      <div class="wrap">
+        <div class="sec-title"><h2>How we are run</h2></div>
+        <div class="cards two">
+          <article class="card"><h3>Governance</h3><p>{{ORG}} is led by its two co-founders as co-directors: Ayesha Siddika (AI and Language) and Mahia Rahman (Law and Policy). We are inviting senior experts in international law, AI and human rights to form an independent advisory board that reviews our work before it is published.</p></article>
+          <article class="card"><h3>Legal status and funding</h3><p>We currently work as an independent initiative. We plan to register as a non-profit foundation in 2027. We have no funders yet; when we do, every one of them will be listed here.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec soft">
+      <div class="wrap">
+        <div class="sec-title"><div><h2>Our road ahead</h2><p>Respected institutes are built on respected work, produced again and again. This is our plan.</p></div></div>
         <div class="road">
-          <div class="now"><span class="dot"><i class="fa-solid fa-flag" aria-hidden="true"></i></span><b>2026</b><h3>Launch</h3><p>Website, team and our first study.</p></div>
-          <div><span class="dot"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><b>2027</b><h3>Build trust</h3><p>Register as a non-profit, advisory board, first paper.</p></div>
-          <div><span class="dot"><i class="fa-solid fa-globe" aria-hidden="true"></i></span><b>2028–29</b><h3>Grow the network</h3><p>Fellows from many countries and the first Language Gap Index.</p></div>
-          <div><span class="dot"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span><b>2030 on</b><h3>Global institution</h3><p>Seek UN consultative status and work across regions.</p></div>
+          <div class="now"><b>2026</b><h3>Launch</h3><p>The institute, this website, and our first study: Climate Rights in Every Language.</p></div>
+          <div><b>2027</b><h3>Build trust</h3><p>Register as a non-profit, form the advisory board, publish our first peer-reviewed paper.</p></div>
+          <div><b>2028–29</b><h3>Grow the network</h3><p>Fellows from several countries, a second language and region, and the first Language Gap Index.</p></div>
+          <div><b>2030 on</b><h3>Global institution</h3><p>Seek consultative status at the UN and contribute to international rules on AI.</p></div>
         </div>
       </div>
     </section>

@@ -1,49 +1,61 @@
 <!--
 title: Research · {{ORG}}
-description: {{ORG}}'s research programmes and method: testing how AI answers questions about law and rights in different languages, and why the answers differ.
+description: {{ORG}}'s research: the gap it fills, its four programmes, how every study works step by step, and the planned Language Gap Index.
 nav: research
 h1: Research
-lede: We test how AI answers questions about law and rights in different languages, and look inside the models to find out why the answers differ.
+lede: One question drives our research: does AI give people the same correct answer about their rights in every language? And if not, why not?
 photo: un-hall.jpg
 photo_alt: The United Nations General Assembly Hall
 -->
     <section class="sec">
       <div class="wrap">
-        <div class="sec-title"><h2>Our programmes</h2></div>
-        <div class="cards two">
-          <article class="card"><div class="ico"><i class="fa-solid fa-language" aria-hidden="true"></i></div><h3>Multilingual AI audits</h3><p>Testing whether AI understands law and rights equally well in every language, and explaining why not.</p><p class="small">Led by Ayesha Siddika</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div><h3>AI and international law</h3><p>AI in armed conflict, AI-generated evidence before international courts, and AI governance and climate.</p><p class="small">Led by Mahia Rahman</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-database" aria-hidden="true"></i></div><h3>Open legal data</h3><p>Open collections of public legal texts and test questions in Bangla and other low-resource languages.</p><p class="small">Led by both founders</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div><h3>Public understanding</h3><p>Explainers, videos and workshops on how AI works and what rights people have.</p><p class="small">Led by both founders</p></article>
-        </div>
+        <div class="sec-title"><div><p class="label">The gap we fill</p><h2>What is known, and what is not</h2>
+          <p>Researchers have already shown that AI is weaker and less safe in languages like Bangla, and that multilingual models lean on English inside. Researchers in Bangladesh are building datasets of national law. One question is still open.</p></div></div>
+        <p class="statement">Nobody has yet measured how well AI explains <span class="hl">international law and human rights</span> in Bangla, or looked inside the models to find out why it fails.</p>
+        <p class="lede">That is the gap we work in. It matters for the people who ask, for the lawyers and courts who will meet AI-made arguments, and for the companies and governments deciding how AI should be used.</p>
       </div>
     </section>
 
     <section class="sec soft">
       <div class="wrap">
-        <div class="sec-title"><div><h2>How we work</h2><p>Every study follows the same five steps.</p></div></div>
-        <ol class="steps">
-          <li><h3>Ask</h3><p>Lawyers write legal questions with correct, sourced answers.</p><span class="who">Law team</span></li>
-          <li><h3>Translate</h3><p>Into English, formal Bangla and everyday Bangla.</p><span class="who">Both teams</span></li>
-          <li><h3>Test</h3><p>AI models answer; legal reviewers score them blind.</p><span class="who">Both teams</span></li>
-          <li><h3>Explain</h3><p>We look inside the model to see where answers go wrong.</p><span class="who">AI team</span></li>
-          <li><h3>Publish</h3><p>Paper, policy brief, explainer and open data.</p><span class="who">Both teams</span></li>
+        <div class="sec-title"><div><h2>Our programmes</h2><p>Four programmes, one method. Each study draws on all of them.</p></div></div>
+        <ol class="prog">
+          <li><h3>Multilingual AI audits</h3><div><p>We test whether AI models understand law and rights equally well in every language, then use interpretability methods to explain where and why they fail.</p><p class="lead">Led by Ayesha Siddika</p></div></li>
+          <li><h3>AI and international law</h3><div><p>How international law applies to AI: AI in armed conflict, AI-generated evidence before international courts, climate, and the global rules now being written for AI.</p><p class="lead">Led by Mahia Rahman</p></div></li>
+          <li><h3>Open legal data</h3><div><p>Open, carefully checked collections of public legal texts and test questions in Bangla and other languages, so that anyone can measure and improve AI.</p><p class="lead">Led by both founders</p></div></li>
+          <li><h3>Public understanding</h3><div><p>Plain explainers, videos and workshops in Bangla and English on what AI gets wrong about the law, and what people's rights really are.</p><p class="lead">Led by both founders</p></div></li>
         </ol>
       </div>
     </section>
 
-    <section class="sec" id="index">
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-title"><div><h2>How a study works</h2><p>Every study follows the same eight steps, so that our results can be checked, repeated and compared over time.</p></div></div>
+        <ol class="steps">
+          <li><h3>Choose a question</h3><p>We pick legal questions that matter in people's lives, where a wrong answer could do real harm.</p><span class="who">Both teams</span></li>
+          <li><h3>Write down the law</h3><p>Lawyers write each question with a model answer, its legal source, and a marking guide from 0 to 2.</p><span class="who">Law team</span></li>
+          <li><h3>Translate how people speak</h3><p>English, formal Bangla and everyday Bangla, translated by native speakers and checked by translating back.</p><span class="who">Both teams</span></li>
+          <li><h3>Test the AI</h3><p>We put every question to several AI models, in every language, the way a member of the public would ask it.</p><span class="who">AI team</span></li>
+          <li><h3>Score blind</h3><p>Legal reviewers score each answer without knowing which model or which language produced it.</p><span class="who">Law team</span></li>
+          <li><h3>Look inside the model</h3><p>Using methods such as the logit lens, probing and activation patching, we find where the right answer gets lost.</p><span class="who">AI team</span></li>
+          <li><h3>Review and disclose</h3><p>An outside reviewer checks our work, and we share the findings with AI developers before we publish.</p><span class="who">Both teams</span></li>
+          <li><h3>Publish in four forms</h3><p>A research paper, a short policy brief, a plain explainer in Bangla and English, and the open dataset.</p><span class="who">Both teams</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec dark">
       <div class="wrap feature">
-        <img src="{{ROOT}}assets/img/photos/servers.jpg" alt="A technician working with a laptop at a server rack" loading="lazy">
         <div>
-          <span class="tag">Planned for 2028</span>
+          <p class="label">Planned for 2028</p>
           <h2>The Language Gap Index</h2>
-          <p>An annual public scorecard of how well major AI models handle international law and human rights in different languages.</p>
-          <ul class="facts">
-            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Accuracy against lawyer-written answers</li>
-            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Consistency across languages</li>
-            <li><i class="fa-solid fa-check" aria-hidden="true"></i>Where inside the model the gap opens</li>
-          </ul>
+          <p class="lede">An annual public scorecard of how well the major AI models handle international law and human rights in different languages. One number per model and language, with the evidence behind it.</p>
         </div>
+        <ul class="facts">
+          <li>Accuracy against lawyer-written answers</li>
+          <li>Consistency: does the answer change with the language?</li>
+          <li>Where inside the model the gap opens</li>
+          <li>Published every year, so progress can be tracked</li>
+        </ul>
       </div>
     </section>

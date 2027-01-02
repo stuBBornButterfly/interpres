@@ -1,86 +1,126 @@
 <!--
 title: {{ORG}} · Institute for AI, Language & International Law
-description: {{ORG}} is an independent institute that checks whether AI explains international law and human rights as accurately in Bangla and other languages as in English.
+description: {{ORG}} is an independent institute that tests whether AI explains international law and human rights as accurately in Bangla as in English, finds out why it doesn't, and publishes everything openly.
 jsonld: yes
 -->
-    <section class="hero" aria-roledescription="carousel" aria-label="Highlights">
-      <div class="slides" tabindex="0">
-        <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
-          <img src="{{ROOT}}assets/img/photos/hague.jpg" alt="The Peace Palace in The Hague, seat of the International Court of Justice">
-          <div class="slide-card">
-            <p class="kicker">Independent research institute</p>
-            <h1>Accountable AI, in every language</h1>
-            <p>We check whether AI explains international law and people's rights as well in Bangla as in English, and we publish what we find.</p>
-            <div class="actions"><a class="btn" href="{{L}}about.html">About us</a><a class="btn line" href="{{L}}research.html">Our research</a></div>
-          </div>
-        </div>
-        <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
-          <img src="{{ROOT}}assets/img/photos/fields.jpg" alt="Farmers harvesting rice in a wetland field in Bangladesh" loading="lazy">
-          <div class="slide-card">
-            <p class="kicker">Our first study</p>
-            <h2>Climate Rights in Every Language</h2>
-            <p>Do AI chatbots explain the World Court's climate opinion correctly to people who ask in Bangla?</p>
-            <div class="actions"><a class="btn" href="{{L}}projects.html">See the study</a></div>
-          </div>
-        </div>
-        <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
-          <img src="{{ROOT}}assets/img/photos/dhaka-university.jpg" alt="Teacher-Student Centre at the University of Dhaka" loading="lazy">
-          <div class="slide-card">
-            <p class="kicker">Get involved</p>
-            <h2>Help us close the language gap</h2>
-            <p>We are looking for lawyers, translators and AI researchers who want to make AI fair in every language.</p>
-            <div class="actions"><a class="btn" href="{{L}}get-involved.html">Join us</a></div>
-          </div>
-        </div>
+    <section class="mhero">
+      <div class="wrap">
+        <p class="label">The language gap</p>
+        <h1>AI changes its answer when you change the language. <span class="hl">The law doesn't.</span></h1>
+        <p class="lede">Millions of people now ask AI chatbots about their rights. We test whether those answers are as accurate in Bangla as in English, find out why they aren't, and publish everything openly.</p>
+        <div class="actions"><a class="btn red" href="#problem">Why this matters</a><a class="btn line" href="{{L}}projects.html">Our first study</a></div>
       </div>
-      <div class="hero-ctrl">
-        <button type="button" data-prev aria-label="Previous slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
-        <div class="dots"><button type="button" aria-label="Slide 1"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button></div>
-        <button type="button" data-next aria-label="Next slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
-        <button type="button" data-play aria-label="Pause slideshow"></button>
+    </section>
+
+    <section class="wrap" aria-label="Key facts">
+      <div class="nums">
+        <div class="num"><b>1 in 29</b><span>people on Earth speaks Bangla, about 284 million in all.</span><small>Ethnologue, 2025; UN population data</small></div>
+        <div class="num"><b class="hl">0.12%</b><span>of the pages in the largest open web archive are in Bangla. For English it is 44%.</span><small><a href="https://commoncrawl.github.io/cc-crawl-statistics/plots/languages">Common Crawl</a>, December 2026</small></div>
+        <div class="num"><b>0</b><span>official Bangla texts of the World Court's 2025 climate opinion. It exists in English and French.</span><small>Statute of the ICJ, art. 39</small></div>
+      </div>
+    </section>
+
+    <section class="sec" id="problem">
+      <div class="wrap">
+        <div class="sec-title">
+          <div><h2>People ask AI about their rights. In Bangla, the answers are weaker.</h2>
+          <p>AI chatbots are free, fast and always open, so for many people they are becoming the first place to ask a legal question. But AI does not know every language equally well, and the research shows the gap is real.</p></div>
+        </div>
+        <ol class="ev">
+          <li>
+            <h3>AI learns mostly from English</h3>
+            <p>AI models learn from text on the web, and the web is mostly English. Bangla is one of the ten most spoken languages in the world, yet it makes up about a tenth of one percent of the largest open web archive.</p>
+            <p class="src">Source: <a href="https://commoncrawl.github.io/cc-crawl-statistics/plots/languages">Common Crawl statistics</a>, crawl of December 2026</p>
+          </li>
+          <li>
+            <h3>It is less safe in Bangla</h3>
+            <p>A 2024 study tested AI models in ten languages. Every model was clearly less safe outside English, and Bengali was among the three least safe languages of all.</p>
+            <p class="src">Source: Wang et al., <a href="https://aclanthology.org/2024.findings-acl.349">All Languages Matter</a>, ACL Findings 2024</p>
+          </li>
+          <li>
+            <h3>It may think in English first</h3>
+            <p>Researchers who looked inside Llama models found that, even for other languages, the middle of the model works in something close to English. That may be one reason answers change between languages, and it is exactly what we study.</p>
+            <p class="src">Source: Wendler et al., <a href="https://aclanthology.org/2024.acl-long.820">Do Llamas Work in English?</a>, ACL 2024</p>
+          </li>
+        </ol>
+        <p class="pull">When the question is about rights, a weaker answer is not a small problem. It can decide whether someone knows they can seek justice.</p>
+      </div>
+    </section>
+
+    <section class="sec dark">
+      <div class="wrap">
+        <div class="sec-title">
+          <div><p class="label">Real questions</p><h2>Questions like these deserve the same answer in every language.</h2></div>
+        </div>
+        <div class="quotes">
+          <article class="q">
+            <p class="who">Climate · A farmer in Satkhira</p>
+            <blockquote>“Salt water has ruined my rice field. Can the countries that caused climate change be held responsible?”</blockquote>
+            <p>Salt now affects more than a million hectares of farmland on Bangladesh's coast. In 2025 the International Court of Justice said states have legal duties on climate change. Its opinion exists only in English and French.</p>
+            <p class="src">Soil Resource Development Institute, in <a href="https://link.springer.com/doi/10.1007/978-3-319-71093-8_18">Salehin et al., 2018</a></p>
+          </article>
+          <article class="q">
+            <p class="who">War · A student in Dhaka</p>
+            <blockquote>“Is it ever legal to bomb a hospital in a war?”</blockquote>
+            <p>The Geneva Conventions give hospitals special protection. A vague or wrong answer here does more than mislead one person: it spreads dangerous misinformation about the laws of war.</p>
+            <p class="src">Geneva Conventions of 1949 and their Additional Protocols</p>
+          </article>
+          <article class="q">
+            <p class="who">Children · A mother in Sylhet</p>
+            <blockquote>“Does my daughter have a right to go to school?”</blockquote>
+            <p>Yes. The right to education is in the UN Convention on the Rights of the Child, which Bangladesh ratified in 1990. She deserves that clear answer in Bangla, not only in English.</p>
+            <p class="src">Convention on the Rights of the Child, art. 28</p>
+          </article>
+        </div>
+        <p class="note">These are examples, not real people. Our studies measure how AI actually answers questions like them.</p>
       </div>
     </section>
 
     <section class="sec">
-      <div class="wrap intro">
-        <h2>The law means the same in every language. AI's answers should too.</h2>
-        <div class="stats">
-          <div class="stat"><b>284M</b><span>people speak Bangla</span><small>Ethnologue, 2025</small></div>
-          <div class="stat"><b>7,000+</b><span>languages spoken worldwide</span><small>Ethnologue</small></div>
-          <div class="stat"><b>2</b><span>official languages of the ICJ's 2025 climate opinion: English and French</span><small>Statute of the ICJ, art. 39</small></div>
+      <div class="wrap">
+        <div class="sec-title">
+          <div><h2>What we do</h2><p>A lawyer and an AI researcher, working on one question: can people trust what AI tells them about their rights, in their own language?</p></div>
+          <a class="link-more" href="{{L}}research.html">Our research<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
+        <ol class="prog">
+          <li><h3>Multilingual AI audits</h3><div><p>We ask AI models the same legal question in English, formal Bangla and everyday Bangla. Legal reviewers score the answers without knowing which is which, and we look inside the models to find where the knowledge gets lost.</p></div></li>
+          <li><h3>AI and international law</h3><div><p>How international law should govern AI, from AI in armed conflict to AI-generated evidence before international courts.</p></div></li>
+          <li><h3>Open legal data</h3><div><p>Carefully translated, lawyer-checked legal questions and answers in Bangla, free for anyone to use and build on.</p></div></li>
+          <li><h3>Public understanding</h3><div><p>Plain explainers in Bangla and English, so people know where AI gets the law wrong and what their rights really are.</p></div></li>
+        </ol>
       </div>
     </section>
 
     <section class="sec soft">
-      <div class="wrap">
-        <div class="sec-title">
-          <div><h2>What we do</h2><p>Lawyers and AI researchers, working together.</p></div>
-          <a class="link-more" href="{{L}}research.html">All research<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-        <div class="cards">
-          <article class="card"><div class="ico"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div><h3>AI and international law</h3><p>AI in armed conflict, AI evidence in international courts, and AI governance.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-language" aria-hidden="true"></i></div><h3>Multilingual AI audits</h3><p>We test AI on law and rights in many languages, and find out why it fails.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-database" aria-hidden="true"></i></div><h3>Open legal data</h3><p>Free, carefully checked legal datasets in Bangla and other languages.</p></article>
-          <article class="card"><div class="ico"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div><h3>Public understanding</h3><p>Plain-language explainers, videos and workshops in Bangla and English.</p></article>
+      <div class="wrap feature">
+        <img src="{{ROOT}}assets/img/photos/fields.jpg" alt="Farmers harvesting rice in a wetland field in Bangladesh" loading="lazy">
+        <div>
+          <p class="label">Our first study · In preparation</p>
+          <h2>Climate Rights in Every Language</h2>
+          <p>Bangladesh is among the countries most exposed to climate change, so the World Court's 2025 climate opinion matters here more than almost anywhere. We are testing whether AI chatbots explain it correctly to people who ask in Bangla.</p>
+          <ul class="facts">
+            <li>About 60 legal questions, each with a lawyer-written answer and its source</li>
+            <li>Asked in English, formal Bangla and everyday Bangla</li>
+            <li>Four AI models, scored blind by legal reviewers</li>
+            <li>Findings shared with AI developers before we publish</li>
+          </ul>
+          <a class="btn" href="{{L}}projects.html">How the study works</a>
         </div>
       </div>
     </section>
 
     <section class="sec">
-      <div class="wrap feature">
-        <img src="{{ROOT}}assets/img/photos/fields.jpg" alt="Rice harvest in a wetland field, Bangladesh" loading="lazy">
+      <div class="wrap story">
         <div>
-          <span class="tag">Current study</span>
-          <h2>Climate Rights in Every Language</h2>
-          <p class="lede">Does AI explain the International Court of Justice's 2025 climate opinion as well in Bangla as in English?</p>
-          <ul class="facts">
-            <li><i class="fa-solid fa-gavel" aria-hidden="true"></i>About 60 legal questions with lawyer-checked answers</li>
-            <li><i class="fa-solid fa-language" aria-hidden="true"></i>English, formal Bangla and everyday Bangla</li>
-            <li><i class="fa-solid fa-robot" aria-hidden="true"></i>Four AI models, scored blind by legal reviewers</li>
-            <li><i class="fa-solid fa-box-open" aria-hidden="true"></i>Open dataset and a plain-language explainer</li>
-          </ul>
-          <a class="btn" href="{{L}}projects.html">Read more</a>
+          <p class="label ink">Our story</p>
+          <h2>Why a lawyer and an AI researcher started {{ORG}}</h2>
+          <p>Mahia Rahman works on international law, climate justice and human rights. Ayesha Siddika works on AI, and on making it reliable in Bangla. We kept arriving at the same problem from opposite sides: the law needs to understand AI, and AI needs to understand language and the law.</p>
+          <p>We both work in Bangla and English, so we see the gap first-hand. {{ORG}} is our answer: careful, open research that holds AI to the same standard in every language, starting with ours.</p>
+          <div class="actions"><a class="btn" href="{{L}}about.html">Read our story</a><a class="btn line" href="{{L}}people.html">Meet the team</a></div>
+        </div>
+        <div class="duo">
+          <figure><img src="{{ROOT}}assets/img/people/ayesha-siddika.jpg" alt="Portrait of Ayesha Siddika" loading="lazy" width="400" height="400"><figcaption>Ayesha Siddika<span>Co-Director, AI and Language</span></figcaption></figure>
+          <figure><img src="{{ROOT}}assets/img/people/mahia-rahman.jpg" alt="Portrait of Mahia Rahman" loading="lazy" width="400" height="400"><figcaption>Mahia Rahman<span>Co-Director, Law and Policy</span></figcaption></figure>
         </div>
       </div>
     </section>
@@ -92,9 +132,9 @@ jsonld: yes
           <a class="link-more" href="{{L}}news.html">All news<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
         <div class="cards three">
-          <article class="card img"><img src="{{ROOT}}assets/img/photos/hague.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span><i class="fa-regular fa-calendar" aria-hidden="true"></i>1 January 2027</span><span class="tag">Announcement</span></div><h3><a href="{{L}}news/introducing-interpres.html">Introducing {{ORG}}</a></h3><p>A new independent institute for AI, language and international law.</p></div></article>
-          <article class="card img"><img src="{{ROOT}}assets/img/photos/sundarbans.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span><i class="fa-regular fa-calendar" aria-hidden="true"></i>1 January 2027</span><span class="tag">Explainer</span></div><h3><a href="{{L}}news/icj-climate-opinion-explained.html">What the World Court said about climate change</a></h3><p>The 2025 advisory opinion in plain words.</p></div></article>
-          <article class="card img"><img src="{{ROOT}}assets/img/photos/servers.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span><i class="fa-regular fa-calendar" aria-hidden="true"></i>1 January 2027</span><span class="tag">Explainer</span></div><h3><a href="{{L}}news/why-ai-answers-change-with-language.html">Why AI answers change with the language</a></h3><p>What research tells us about AI in Bangla and other languages.</p></div></article>
+          <article class="card img"><img src="{{ROOT}}assets/img/photos/hague.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span>1 January 2027</span><span class="tag">Announcement</span></div><h3><a href="{{L}}news/introducing-interpres.html">Introducing {{ORG}}</a></h3><p>A new independent institute for AI, language and international law.</p></div></article>
+          <article class="card img"><img src="{{ROOT}}assets/img/photos/sundarbans.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span>1 January 2027</span><span class="tag">Explainer</span></div><h3><a href="{{L}}news/icj-climate-opinion-explained.html">What the World Court said about climate change</a></h3><p>The 2025 advisory opinion in plain words.</p></div></article>
+          <article class="card img"><img src="{{ROOT}}assets/img/photos/servers.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span>1 January 2027</span><span class="tag">Explainer</span></div><h3><a href="{{L}}news/why-ai-answers-change-with-language.html">Why AI answers change with the language</a></h3><p>What research tells us about AI in Bangla and other languages.</p></div></article>
         </div>
       </div>
     </section>
@@ -106,8 +146,8 @@ jsonld: yes
           <a class="link-more" href="{{L}}events.html">All events<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
         <div class="events">
-          <article class="event"><div class="date"><b>2027</b><span>Early</span></div><div><h3>Launch webinar: AI, language and international law</h3><p><i class="fa-solid fa-video" aria-hidden="true"></i> Online · English</p></div><span class="tag">Date to be announced</span></article>
-          <article class="event"><div class="date"><b>2027</b><span>Series</span></div><div><h3>AI and your rights: webinars in Bangla</h3><p><i class="fa-solid fa-video" aria-hidden="true"></i> Online · Bangla</p></div><span class="tag">Dates to be announced</span></article>
+          <article class="event"><div class="date"><b>2027</b><span>Early</span></div><div><h3>Launch webinar: AI, language and international law</h3><p>Online · English</p></div><span class="tag">Date to be announced</span></article>
+          <article class="event"><div class="date"><b>2027</b><span>Series</span></div><div><h3>AI and your rights: webinars in Bangla</h3><p>Online · Bangla</p></div><span class="tag">Dates to be announced</span></article>
         </div>
       </div>
     </section>

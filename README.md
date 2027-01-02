@@ -34,7 +34,7 @@ Then open http://localhost:8000. The Bangla site is at http://localhost:8000/bn/
 
 ## What's on the site
 
-- **Home:** photo slideshow (3 slides), key numbers, the four programmes, the current study, latest news and upcoming events.
+- **Home:** the manifesto headline, three key numbers, the evidence (with sources), real-life example questions, the four programmes, the first study, the founders' story, latest news and upcoming events.
 - **Main pages:** About, Research, Projects, News (with 3 articles), Events, Our team, Get involved and Contact.
 - **Other pages:** Privacy, Photo credits and a not-found page.
 - **On every page:** a newsletter signup, social media icons and an English/বাংলা switch.

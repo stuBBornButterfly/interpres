@@ -134,8 +134,8 @@ def main():
                 v["JSONLD"] = fill(jsonld, v)
                 if lang == "en":
                     v["SEARCH_META"] = ('<meta name="claude:search" content="Bilingual website of an independent research institute on AI, language and international law. '
-                                        'Visitors browse a photo slideshow, research programmes, news, events and team pages in English or Bangla, and can subscribe or get in touch. '
-                                        'Clean white international-organisation look with one bright blue. Also: NGO website, think tank homepage.">')
+                                        'Visitors read the case for accountable AI in every language, the evidence, research programmes, the first study, news, events and team pages in English or Bangla. '
+                                        'Bold think-tank manifesto look: huge black type on warm paper, one signal red, black and white photographs. Also: NGO website, research institute homepage.">')
 
             phead = ""
             if meta.get("h1"):
@@ -145,13 +145,14 @@ def main():
                 crumbs.append(f'<span aria-current="page">{fill(meta.get("crumb", meta["h1"]), base)}</span>')
                 img = ""
                 if meta.get("photo"):
-                    img = f'<img src="{root}assets/img/photos/{meta["photo"]}" alt="{meta.get("photo_alt", "")}">'
-                cls = "phead" if img else "phead noimg"
+                    img = (f'<figure class="phead-photo"><img src="{root}assets/img/photos/{meta["photo"]}" '
+                           f'alt="{meta.get("photo_alt", "")}"></figure>')
+                label = f'<p class="label">{fill(meta["label"], base)}</p>' if meta.get("label") else ""
                 lede = f'<p class="lede">{fill(meta["lede"], base)}</p>' if meta.get("lede") else ""
                 sep = '<span aria-hidden="true">/</span>'
-                phead = (f'    <section class="{cls}"><div class="wrap"><div>'
-                         f'<nav class="crumbs" aria-label="Breadcrumb">{sep.join(crumbs)}</nav>'
-                         f'<h1>{fill(meta["h1"], base)}</h1>{lede}</div>{img}</div></section>')
+                phead = (f'    <section class="phead"><div class="wrap">'
+                         f'<nav class="crumbs" aria-label="Breadcrumb">{sep.join(crumbs)}</nav>{label}'
+                         f'<h1>{fill(meta["h1"], base)}</h1>{lede}{img}</div></section>')
             v["PHEAD"] = phead
             v["BODY"] = fill(body, v)
             html_out = fill(layout, v)
